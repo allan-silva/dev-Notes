@@ -1,4 +1,4 @@
-# dev-Notes
+# daily-Notes
 
 Claude para gerenciamento de notas de desenvolvimento.
 
