@@ -1,0 +1,8 @@
+# Dados pessoais/gerados - NÃO versionar
+daily/
+backups/
+radar.md
+tags.md
+pessoas.md
+jira.md
+*.zip
