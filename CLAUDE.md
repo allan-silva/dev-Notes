@@ -1,4 +1,4 @@
-# dev-Notes
+# daily-Notes
 
 Repositório de notas de desenvolvimento e documentação técnica.
 
