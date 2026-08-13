@@ -57,6 +57,7 @@ Tomadas de decisão e alterações de prioridade.
 - Itens em formato checklist: `- [ ]` pendente, `- [x]` finalizado
 - **Não transbordar radar**: ao criar nota de novo dia, não copiar itens pendentes do dia anterior (consultar `radar.md` quando necessário)
 - **Finalizar item**: marcar como `- [x]`
+- **Ao mostrar radar**: exibir apenas itens pendentes (`[ ]`) por padrão. Mostrar completo (incluindo finalizados) apenas se explicitamente pedido.
 
 Arquivo centralizado: `radar.md`
 - Réplica centralizada dos itens de radar de todas as notas diárias
