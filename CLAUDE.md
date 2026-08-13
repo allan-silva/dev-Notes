@@ -7,6 +7,7 @@ Repositório de notas de desenvolvimento e documentação técnica.
 - Arquivos em Markdown (.md)
 - Organizar por tema/projeto em subdiretórios
 - Manter notas concisas e objetivas
+- **Não inventar informações**: pode corrigir gramática e melhorar redação, mas nunca adicionar dados que o usuário não forneceu
 
 ## Notas Diárias
 
