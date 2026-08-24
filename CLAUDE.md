@@ -11,7 +11,7 @@ Repositório de notas de desenvolvimento e documentação técnica.
 
 ## Notas Diárias
 
-**IMPORTANTE**: Sempre verificar a data atual do sistema (env) antes de criar ou consultar notas. "Hoje" = data em `Today's date` do env, "ontem" = dia anterior.
+**IMPORTANTE**: Sempre verificar a data atual do sistema (env) antes de criar ou consultar notas. "Hoje" = data em `Today's date` do env, "ontem" = dia anterior. **NÃO assumir que as notas são sequenciais** - pode ter finais de semana, feriados ou dias sem nota. Sempre olhar o relógio (env), nunca inferir a data pela última nota.
 
 Quando o usuário pedir para registrar notas:
 - Salvar em `daily/YYYY-MM-DD.md` (ex: `daily/2026-08-11.md`)
